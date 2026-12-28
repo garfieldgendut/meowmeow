@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patel Fleur | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+
+        <div class="brand">
+            <a href="index.html">Patel Fleur</a>
+            <p>FLOWERS &amp; LIFESTYLE STUDIO</p>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="news.html">News & Activities</a>
+            <a href="contact.html" class="active" aria-current="page">Contact Us</a>
+        </nav>
+
+    </header>
+
+
+    <main id="main-content">
+
+        <!-- CONTACT INTRODUCTION -->
+        <section class="page-intro">
+            <p class="section-label">GET IN TOUCH</p>
+            <h1>Contact Us</h1>
+            <p>Whether you are interested in a custom bouquet, wedding flowers or a studio activity, we would love to know what you have in mind.</p>
+        </section>
+
+
+        <!-- CONTACT INFORMATION AND FORM -->
+        <section class="page-section first-section">
+
+            <div class="contact-layout">
+
+                <div class="contact-information">
+
+                    <img src="images/birthday.jpg"
+                         alt="A thoughtfully wrapped bouquet of soft pink and cream flowers">
+
+                    <h2>Studio Information</h2>
+
+                    <p>
+                        For questions about floral arrangements, celebrations and
+                        studio activities, use the enquiry form.
+                    </p>
+
+                    <p><strong>Location:</strong> Malaysia (studio location to be announced)</p>
+                    <p><strong>Business email and phone:</strong> To be announced</p>
+                    <p><strong>Opening hours:</strong> To be announced</p>
+
+                    <h3>Enquiry Topics</h3>
+
+                    <ul class="detail-list">
+                        <li>Floral arrangements and custom gifts.</li>
+                        <li>Wedding and event flowers.</li>
+                        <li>Floral workshops and studio activities.</li>
+                        <li>General questions about Patel Fleur.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+                <div class="form-section">
+
+                    <h2>Enquiry Form</h2>
+
+                    <form id="contact-form" aria-describedby="form-note">
+
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your full name" required>
+
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email address" required>
+
+                        <label for="phone">Phone Number (optional)</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="Enter your phone number">
+
+                        <label for="service">Service of Interest *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Please select a service</option>
+                            <option value="birthday">Birthday Bouquets</option>
+                            <option value="romance">Love &amp; Anniversaries</option>
+                            <option value="wedding">Wedding &amp; Event Flowers</option>
+                            <option value="custom">Custom Arrangements</option>
+                            <option value="studio">Vinyl &amp; Coffee Corner</option>
+                            <option value="workshop">Floral Workshops</option>
+                            <option value="general">General Enquiry</option>
+                        </select>
+
+                        <label for="date">Preferred Date (optional)</label>
+                        <input type="date" id="date" name="date">
+
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6"
+                                  placeholder="Share your occasion, preferred flowers, colour theme or budget."
+                                  required></textarea>
+
+                        <p class="small-note left-note">* Required fields</p>
+
+                        <button type="submit" class="primary-button" id="submit-button" disabled>
+                            Submit Enquiry
+                        </button>
+
+                        <p id="form-note" class="form-note">
+                            Demo form: use sample details. Information is not sent or stored.
+                        </p>
+
+                        <noscript>
+                            <p>Please enable JavaScript to check the form. No information will be sent.</p>
+                        </noscript>
+
+                        <p id="form-result" role="status"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>Patel Fleur</h2>
+                <p>Flowers, music and little moments.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Our Services</a>
+                <a href="news.html">News &amp; Activities</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Enquiries</h3>
+                <p>For floral gifts, wedding flowers and studio activities.</p>
+                <a href="contact.html">Contact &amp; enquiry form</a>
+            </div>
+
+        </div>
+
+        <p class="copyright">© 2026 Patel Fleur | IMD318 academic website for a proposed business. All business information and photographs are illustrative.</p>
+
+    </footer>
+
+</body>
+
+</html>
