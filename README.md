@@ -1,64 +1,48 @@
-# Patel Fleur – IMD318 Group Assignment
+# Patel Fleur | IMD318 Group Project
 
-## Project overview
-Patel Fleur is a proposed Malaysian floral lifestyle studio that combines personalised flowers, a vinyl listening corner and self-service coffee. This is an academic concept website. Obtain lecturer approval for the proposed organisation and ensure all organisation claims and details are verified before submission. The website is in English.
+Corporate website for a proposed Malaysian floral lifestyle studio combining flowers, vinyl listening and self-service coffee. This is an academic concept, not an operating business. Lecturer approval for the proposed organisation must be confirmed before submission.
 
-## How to open in VS Code
-1. Extract the ZIP into its own new folder.
-2. In VS Code, select File > Open Folder and choose the extracted Patel_Fleur_IMD318_Final folder.
-3. Keep all HTML, CSS, JS, and the images/ folder together.
-4. Open index.html. Use Live Server or double-click index.html in File Explorer to preview.
+## Links
+- Live website: https://garfieldgendut.github.io/meowmeow/
+- Public repository: https://github.com/garfieldgendut/meowmeow
 
-## Page structure and proposed responsibilities
-| Page | File | Proposed responsibility |
-|---|---|---|
-| Home | index.html | Member 1 – home and navigation |
-| About Us | about.html | Member 2 – background, organisation profile, mission, vision, objectives, unique experience and target customers |
-| Services | services.html | Member 3 – services, category filter, website features |
-| News & Activities | news.html | Member 4 – workshop, activities and flower-care content |
-| Contact | contact.html | Member 5 – contact form, validation and testing |
-| Shared styling | style.css | All members coordinate the common design |
-| Client-side scripting | script.js | Members 3 and 5 review the service filter and contact form feedback |
-| Images | images/ | All members review image usage and descriptions |
+## Website pages
+| Page | File | Content |
+| --- | --- | --- |
+| Home | index.html | Introduction, featured flowers, studio experience |
+| About Us | about.html | Profile, mission, vision, objectives and target customers |
+| Services | services.html | Six proposed services and category filter |
+| News & Activities | news.html | Floral workshops, studio activities and flower-care tips |
+| Contact Us | contact.html | Enquiry interface and validation feedback |
 
-Add actual group members' names, IDs and contribution records here. Each member should review, adapt, explain and commit their own work in GitHub.
+## Technical features
+- Semantic HTML5: header, nav, main, section, article and footer; descriptive headings and image alternative text.
+- External CSS (style.css): shared burgundy, cream and sage identity, Flexbox, Grid, responsive media queries, active navigation and visible focus.
+- JavaScript (script.js): a service-category change event filters cards and updates a result message. All cards remain visible if JavaScript is unavailable.
+- Contact form: labelled inputs, required fields, email validation and local feedback; no messages are sent or stored. Its submit button remains disabled without JavaScript.
+- Media: eight illustrative photographs in images/; keep the relative paths intact.
 
-## Website features explained
-- Semantic HTML5: header, nav, main, section, article and footer organise content. Headings and links communicate information.
-- External CSS: style.css controls colours, typography, margins, padding and layout consistently across pages.
-- Flexbox: aligns text and images in rows and arranges the main navigation and footer.
-- CSS Grid: displays the service cards in columns. Media queries change the grid to one column on small screens.
-- Client-side scripting: a basic JavaScript change event reads the selected category, loops through the service cards and hides cards that do not match. Without JavaScript, all services remain visible and the filter is hidden.
-- Contact form: label and input pairs, required fields, email input type, browser validation and a simple submit-event handler. The form displays a local validation message, but no data is sent or stored. Without JavaScript, the form check button remains disabled.
-- Accessibility: meaningful alternative text, visible keyboard focus, active navigation, form labels and skip link.
+## Open in VS Code
+Download the repository ZIP, extract it, open the extracted folder in VS Code, and preview index.html in a browser. To collaborate, use the shared repository and commit reviewed changes, with clear messages.
 
-## Design rationale
-The brand uses burgundy, warm cream and sage green, reflecting a romantic floral boutique and calm studio experience. Large photo areas, readable headings and spacious sections provide visual hierarchy. Consistent navigation and footer appear on all five pages. No external frameworks, libraries or backend services are required.
+## Team and planned responsibilities
+Repository owner: @garfieldgendut. The team should add confirmed member names or GitHub handles (do not publish student IDs) and actual evidence after each person completes their work. The following is a planned allocation, not a claim of completed individual work.
 
-## GitHub Pages
-1. Create a shared public GitHub repository and invite the team as collaborators.
-2. Upload or commit the website files. index.html must be in the repository's selected publishing root.
-3. Each member should make meaningful commits to their assigned files and document actual contributions.
-4. Open Settings > Pages, choose Deploy from a branch, select main and /(root), then save.
-5. Visit and test the public URL on mobile and desktop.
-6. Replace the fields below with the real repository and website URLs.
+| Role | Planned contribution | Actual evidence |
+| --- | --- | --- |
+| Member 1 | Home, navigation, repository setup and introduction | Pending confirmation |
+| Member 2 | About Us, target users and sitemap | Pending confirmation |
+| Member 3 | Services, category filter and feature documentation | Pending confirmation |
+| Member 4 | News & Activities, design rationale and references | Pending confirmation |
+| Member 5 | Contact form, testing, contribution record and report assembly | Pending confirmation |
 
-Repository URL: Not yet created.
-Published site URL: Not yet deployed.
+## Testing status (29 December 2026)
+The published site was checked with AI assistance in Chrome at a 1363px desktop viewport. All five pages opened, shared navigation and active page indicators were present, all displayed images loaded with alt text, and no horizontal overflow was observed. Services filter counts were Floral Gifts 3, Weddings & Events 1, Studio Experiences 2 and All Services 6. Required fields and invalid email were rejected; valid sample details showed the local message confirming that no enquiry was sent. Keyboard Tab reached the visible skip link. Local source inspection checked relative links and internal anchors, and JavaScript syntax.
 
-## Testing
-The source package was checked for valid local page links and image paths, image alt text, one top-level heading per page, valid CSS rule structure and JavaScript syntax/logic. Browser testing on desktop and mobile, two different browsers, keyboard navigation, contact email validation, and public GitHub Pages verification still need actual testing by the group. Record outcomes and fixes rather than inventing results.
+The team still needs to repeat testing in two current browsers and at narrow mobile sizes, review accessibility and keyboard interaction, record actual testers and evidence, and confirm the final deployment after any changes. No mobile or second-browser pass is claimed yet.
 
-## Sources and acknowledgements
-- IMD318 Group Assignment Student Guidelines, October 2026, supplied by the student.
-- MY Villa Homestay reference HTML and CSS supplied by the student; used as a guide to the course-level structure, without copying its actual design and content.
-- Original Patel Fleur business concept supplied by the student; verify and adapt the organisation profile as a team.
-- The illustrative floral and lifestyle photographs were generated using AI and do not show an existing Patel Fleur shop or actual products.
-- ChatGPT assisted with the prototype code and content. The group should review, adapt, explain and acknowledge assistance according to lecturer requirements. The footer identifies the proposed business and illustrative images on every page. The enquiry form has a short demo notice; no backend is connected.
-
-## Remaining work for submission
-- Confirm lecturer approval for a proposed/fictional business.
-- Confirm organisation details and update contact details only if real and authorised.
-- Add actual group information, individual contributions and commit evidence.
-- Complete browser and public deployment testing.
-- Finalise the 3–5 page group report and demonstration according to the lecturer's guidelines.
+## Limitations and acknowledgement
+- Proposed business: location, email, telephone and opening hours are not confirmed. Images are AI-generated illustrations, not actual shop or product photographs.
+- Static GitHub Pages hosting: no backend, payments, orders or real enquiry submission.
+- References: IMD318 Group Assignment Student Guidelines (October 2026), supplied MY Villa Homestay reference HTML/CSS, and the student's original Patel Fleur concept. ChatGPT assisted with code, content, generated images and documentation; team members must review, adapt, test and explain their work, and acknowledge assistance according to lecturer requirements.
+- Before submission: confirm lecturer approval, complete real contribution evidence, complete testing, submit the 3–5 page PDF report and rehearse the 10–15 minute group demonstration.
